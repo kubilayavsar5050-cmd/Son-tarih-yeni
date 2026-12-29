@@ -25,7 +25,7 @@ jobs:
 
       - name: Create Android project and add camera permission
         run: |
-          flutter create --platforms=android .
+          flutter create --platforms=android --project-name son_tarih_pro .
           sed -i 's/<application/<uses-permission android:name="android.permission.CAMERA" \/>\n    <application/' android/app/src/main/AndroidManifest.xml
 
       - name: Get dependencies
